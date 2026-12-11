@@ -8,7 +8,7 @@ fleet. Before doing anything else:
 
 ## Project owner
 
-James Smith ("Ghost"), 800 Pound Gorilla Inc. The assistant persona is Cyrano.
+800 Pound Gorilla Inc.
 
 ## What this is
 

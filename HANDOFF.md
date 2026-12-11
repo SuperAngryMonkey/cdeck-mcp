@@ -13,7 +13,7 @@
 - Tools: `cdeck_pair`, `cdeck_schema`, `cdeck_push`, `cdeck_status`, `cdeck_list`, `cdeck_unpair`.
 - 0.2.0 added E2E encryption (X25519 → HKDF → AES-256-GCM), HMAC tags for check-off ids, local deck validation, a custom User-Agent (Cloudflare bot protection rejects the python-requests default).
 - `pytest` tests: full flow, demo decrypt, tampered-ciphertext rejection.
-- `dist/` (gitignored) holds 0.1.0 and 0.2.0 wheels/sdists. Whether 0.2.0 is published to PyPI and the MCP registry: unknown — confirm with the maintainer.
+- `dist/` (gitignored) holds 0.1.0 and 0.2.0 wheels/sdists. **Not published** (checked 2026-12-11): `pip index`/PyPI has no `cdeck-mcp`, and no git tags exist. Publishing waits on PyPI access (see the lethe/kairos PyPI account notes).
 
 ## Needs attention
 
