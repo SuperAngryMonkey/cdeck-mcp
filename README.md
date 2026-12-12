@@ -1,5 +1,7 @@
 # cdeck-mcp
 
+> **Retired 2026-12-11 — obsolete (Ghost).** No further development. Repo archived on GitHub (read-only); kept for reference. The `cdeck-api` Worker at cdeck.happymonkey.dev is still deployed until Ghost decides whether to delete it.
+
 The Claude side of **[CDeck](https://github.com/SuperAngryMonkey/CDeck)**, an Apple TV dashboard that your own Claude keeps up to date.
 
 No accounts. The 6-character code on your TV is the account.
